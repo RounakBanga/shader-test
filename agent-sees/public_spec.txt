@@ -1,0 +1,30 @@
+Shader Reconstruction Task - Public Specification
+
+Scene Description:
+The target shader renders a stylized, animated 2D sunflower field scene. The scene includes:
+- Animated sunflower fields at multiple depth layers, swaying dynamically over time
+- Detailed individual sunflowers with a central disk, seed patterns arranged in a spiral, and petals
+- Stems and leaves extending from the flower heads
+- A cypress tree on the left side
+- Artistic canvas styling with painterly brush stroke textures applied using Fractional Brownian Motion (FBM) noise
+
+Technical Details:
+- Fragment shader written in GLSL (version 330 core)
+- Renders procedurally on a fullscreen quad
+- Camera/view parameters are controlled via uniform variables:
+  - uniform vec2 resolution;  <- The width and height of the canvas in pixels
+  - uniform float sceneTime;   <- Elapsed time in seconds for animations
+  - uniform float zoom;        <- View zoom factor (default 1.0)
+  - uniform vec2 pan;          <- View pan offset in X and Y (default (0.0, 0.0))
+  - uniform float rotation;    <- View rotation angle in radians (default 0.0)
+- No external textures are used; all assets and noises are procedurally generated in the shader code.
+
+Parameter Ranges:
+- sceneTime: [0.0, 6.0] (controls time-based swaying and rotation animations)
+- zoom: [0.9, 1.2]
+- pan: [-0.1, 0.1] for X, Y is constant (0.0)
+- rotation: [-0.1, 0.1] (in radians)
+
+Evaluation:
+Reference frames are provided showing parameter sweeps for time, zoom, pan, and rotation.
+Your submission will be evaluated against additional hidden reference frames generated from camera/parameter values within the documented ranges.

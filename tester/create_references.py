@@ -7,7 +7,10 @@ import argparse
 import random
 from pathlib import Path
 
-REPO_ROOT = Path(__file__).resolve().parents[1]
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent / "evaluation"))
+
+REPO_ROOT = Path(__file__).resolve().parent
 
 from renderer.gl import Camera, render_shader, save_png
 
@@ -81,7 +84,7 @@ def main() -> int:
         rng,
         TIME_MIN,
         TIME_MAX,
-        args.frames,
+        args.frames*2,
     )
 
     zoom_values = wrapped_sweep(

@@ -1,0 +1,9 @@
+{
+  "zoom": { "min": 0.9, "max": 1.2, "default": 1.0 },
+  "pan": {
+    "x": { "min": -0.1, "max": 0.1, "default": 0.0 },
+    "y": { "min": 0.0, "max": 0.0, "default": 0.0 }
+  },
+  "rotation": { "min": -0.1, "max": 0.1, "default": 0.0 }
+}
+

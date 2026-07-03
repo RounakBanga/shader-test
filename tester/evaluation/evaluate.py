@@ -5,7 +5,7 @@ import json
 import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "benchmark"))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from compare import compare_images
 from render import main as render_main
@@ -18,14 +18,16 @@ def main() -> int:
     parser.add_argument("--reference-dir", type=Path, default=Path("reference_frames"))
     parser.add_argument("--workspace", type=Path, default=Path("/tmp/shader-eval"))
     parser.add_argument("--output-json", type=Path, default=None)
-    parser.add_argument("--viewpoints", type=int, default=3)
-    parser.add_argument("--frames", type=int, default=5)
+    parser.add_argument("--viewpoints", type=int, default=5)
+    parser.add_argument("--frames", type=int, default=6)
     parser.add_argument("--duration", type=float, default=6.0)
-    parser.add_argument("--seed", type=int, default=1337)
     args = parser.parse_args()
 
+    seed_file = Path(__file__).resolve().parent / "grading_seed.txt"
+    seed = int(seed_file.read_text(encoding="utf-8").strip())
+
     args.workspace.mkdir(parents=True, exist_ok=True)
-    samples = generate(args.seed, args.viewpoints, args.frames, args.duration)
+    samples = generate(seed, args.viewpoints, args.frames, args.duration)
     results = []
     missing = []
     for sample in samples:

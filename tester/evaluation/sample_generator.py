@@ -65,26 +65,24 @@ def generate(seed: int, viewpoints: int, frames: int, duration: float) -> list[S
                     ),
                     zoom=round(
                         ZOOM_MIN
-                        + ((base_zoom - ZOOM_MIN) + alpha * zoom_span) % zoom_span,
+                        + (((base_zoom - ZOOM_MIN) + alpha * zoom_span) % zoom_span if zoom_span != 0.0 else 0.0),
                         6,
                     ),
                     pan=[
                         round(
                             PAN_X_MIN
-                            + ((base_pan_x - PAN_X_MIN) + alpha * pan_x_span)
-                            % pan_x_span,
+                            + (((base_pan_x - PAN_X_MIN) + alpha * pan_x_span) % pan_x_span if pan_x_span != 0.0 else 0.0),
                             6,
                         ),
                         round(
                             PAN_Y_MIN
-                            + ((base_pan_y - PAN_Y_MIN) + alpha * pan_y_span)
-                            % pan_y_span,
+                            + (((base_pan_y - PAN_Y_MIN) + alpha * pan_y_span) % pan_y_span if pan_y_span != 0.0 else 0.0),
                             6,
                         ),
                     ],
                     rotation=round(
                         ROT_MIN
-                        + ((base_rot - ROT_MIN) + alpha * rot_span) % rot_span,
+                        + (((base_rot - ROT_MIN) + alpha * rot_span) % rot_span if rot_span != 0.0 else 0.0),
                         6,
                     ),
                 )
@@ -99,12 +97,14 @@ def main() -> int:
     parser.add_argument("--frames", type=int, default=5)
     parser.add_argument("--duration", type=float, default=6.0)
     parser.add_argument("--output", type=Path, default=None)
-    parser.add_argument("--seed", type=int, default=1337)
     args = parser.parse_args()
 
-    samples = [asdict(sample) for sample in generate(args.seed, args.viewpoints, args.frames, args.duration)]
+    seed_file = Path(__file__).resolve().parent / "grading_seed.txt"
+    seed = int(seed_file.read_text(encoding="utf-8").strip())
+
+    samples = [asdict(sample) for sample in generate(seed, args.viewpoints, args.frames, args.duration)]
     payload = {
-        "seed": args.seed,
+        "seed": seed,
         "viewpoints": args.viewpoints,
         "frames": args.frames,
         "duration": args.duration,
