@@ -1,0 +1,12 @@
+{
+  "name": "sunflower-fields-reconstruction",
+  "source_shader": "../van-gogh.txt",
+  "processed_shader": "../processed_shader/processed.frag",
+  "entry_point": "main",
+  "uniforms": ["resolution", "sceneTime", "zoom", "pan", "rotation"],
+  "output_format": "rgba32f",
+  "default_resolution": [1280, 720],
+  "required_language": "GLSL 330 core",
+  "deterministic": true
+}
+

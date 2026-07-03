@@ -1,0 +1,291 @@
+{
+  "count": 15,
+  "missing_reference_frames": [],
+  "results": [
+    {
+      "metrics": {
+        "exact_equal": true,
+        "mse": 0.0,
+        "psnr": Infinity,
+        "ssim": 1.0
+      },
+      "sample": {
+        "frame": 0,
+        "pan": [
+          0.016633,
+          -0.048295
+        ],
+        "rotation": 0.030883,
+        "sceneTime": -0.005015,
+        "viewpoint": 0,
+        "zoom": 0.907065
+      }
+    },
+    {
+      "metrics": {
+        "exact_equal": true,
+        "mse": 0.0,
+        "psnr": Infinity,
+        "ssim": 1.0
+      },
+      "sample": {
+        "frame": 1,
+        "pan": [
+          0.026633,
+          -0.053295
+        ],
+        "rotation": 0.050883,
+        "sceneTime": 1.504866,
+        "viewpoint": 0,
+        "zoom": 0.917065
+      }
+    },
+    {
+      "metrics": {
+        "exact_equal": true,
+        "mse": 0.0,
+        "psnr": Infinity,
+        "ssim": 1.0
+      },
+      "sample": {
+        "frame": 2,
+        "pan": [
+          0.036633,
+          -0.058295
+        ],
+        "rotation": 0.070883,
+        "sceneTime": 2.998256,
+        "viewpoint": 0,
+        "zoom": 0.927065
+      }
+    },
+    {
+      "metrics": {
+        "exact_equal": true,
+        "mse": 0.0,
+        "psnr": Infinity,
+        "ssim": 1.0
+      },
+      "sample": {
+        "frame": 3,
+        "pan": [
+          0.046633,
+          -0.063295
+        ],
+        "rotation": 0.090883,
+        "sceneTime": 4.504344,
+        "viewpoint": 0,
+        "zoom": 0.937065
+      }
+    },
+    {
+      "metrics": {
+        "exact_equal": true,
+        "mse": 0.0,
+        "psnr": Infinity,
+        "ssim": 1.0
+      },
+      "sample": {
+        "frame": 4,
+        "pan": [
+          0.056633,
+          -0.068295
+        ],
+        "rotation": 0.110883,
+        "sceneTime": 6.006326,
+        "viewpoint": 0,
+        "zoom": 0.947065
+      }
+    },
+    {
+      "metrics": {
+        "exact_equal": true,
+        "mse": 0.0,
+        "psnr": Infinity,
+        "ssim": 1.0
+      },
+      "sample": {
+        "frame": 0,
+        "pan": [
+          0.246124,
+          -0.106219
+        ],
+        "rotation": 0.05626,
+        "sceneTime": 0.006185,
+        "viewpoint": 1,
+        "zoom": 0.968458
+      }
+    },
+    {
+      "metrics": {
+        "exact_equal": true,
+        "mse": 0.0,
+        "psnr": Infinity,
+        "ssim": 1.0
+      },
+      "sample": {
+        "frame": 1,
+        "pan": [
+          0.256124,
+          -0.111219
+        ],
+        "rotation": 0.07626,
+        "sceneTime": 1.494139,
+        "viewpoint": 1,
+        "zoom": 0.978458
+      }
+    },
+    {
+      "metrics": {
+        "exact_equal": true,
+        "mse": 0.0,
+        "psnr": Infinity,
+        "ssim": 1.0
+      },
+      "sample": {
+        "frame": 2,
+        "pan": [
+          0.266124,
+          -0.116219
+        ],
+        "rotation": 0.09626,
+        "sceneTime": 3.004807,
+        "viewpoint": 1,
+        "zoom": 0.988458
+      }
+    },
+    {
+      "metrics": {
+        "exact_equal": true,
+        "mse": 0.0,
+        "psnr": Infinity,
+        "ssim": 1.0
+      },
+      "sample": {
+        "frame": 3,
+        "pan": [
+          0.276124,
+          -0.121219
+        ],
+        "rotation": 0.11626,
+        "sceneTime": 4.498481,
+        "viewpoint": 1,
+        "zoom": 0.998458
+      }
+    },
+    {
+      "metrics": {
+        "exact_equal": true,
+        "mse": 0.0,
+        "psnr": Infinity,
+        "ssim": 1.0
+      },
+      "sample": {
+        "frame": 4,
+        "pan": [
+          0.286124,
+          -0.126219
+        ],
+        "rotation": 0.13626,
+        "sceneTime": 5.99348,
+        "viewpoint": 1,
+        "zoom": 1.008458
+      }
+    },
+    {
+      "metrics": {
+        "exact_equal": true,
+        "mse": 0.0,
+        "psnr": Infinity,
+        "ssim": 1.0
+      },
+      "sample": {
+        "frame": 0,
+        "pan": [
+          -0.075949,
+          -0.034708
+        ],
+        "rotation": 0.108581,
+        "sceneTime": 0.004501,
+        "viewpoint": 2,
+        "zoom": 1.071952
+      }
+    },
+    {
+      "metrics": {
+        "exact_equal": true,
+        "mse": 0.0,
+        "psnr": Infinity,
+        "ssim": 1.0
+      },
+      "sample": {
+        "frame": 1,
+        "pan": [
+          -0.065949,
+          -0.039708
+        ],
+        "rotation": 0.128581,
+        "sceneTime": 1.502456,
+        "viewpoint": 2,
+        "zoom": 1.081952
+      }
+    },
+    {
+      "metrics": {
+        "exact_equal": true,
+        "mse": 0.0,
+        "psnr": Infinity,
+        "ssim": 1.0
+      },
+      "sample": {
+        "frame": 2,
+        "pan": [
+          -0.055949,
+          -0.044708
+        ],
+        "rotation": 0.148581,
+        "sceneTime": 3.004988,
+        "viewpoint": 2,
+        "zoom": 1.091952
+      }
+    },
+    {
+      "metrics": {
+        "exact_equal": true,
+        "mse": 0.0,
+        "psnr": Infinity,
+        "ssim": 1.0
+      },
+      "sample": {
+        "frame": 3,
+        "pan": [
+          -0.045949,
+          -0.049708
+        ],
+        "rotation": 0.168581,
+        "sceneTime": 4.501417,
+        "viewpoint": 2,
+        "zoom": 1.101952
+      }
+    },
+    {
+      "metrics": {
+        "exact_equal": true,
+        "mse": 0.0,
+        "psnr": Infinity,
+        "ssim": 1.0
+      },
+      "sample": {
+        "frame": 4,
+        "pan": [
+          -0.035949,
+          -0.054708
+        ],
+        "rotation": 0.188581,
+        "sceneTime": 5.999414,
+        "viewpoint": 2,
+        "zoom": 1.111952
+      }
+    }
+  ]
+}
